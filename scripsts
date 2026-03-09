@@ -1,0 +1,1 @@
+loadstring(game:HttpGet("https://raw.githubusercontent.com/rioz1s/speedhub/refs/heads/main/scriptst"))()
